@@ -1,13 +1,16 @@
-"""Eighty-Six Sunsets, 3% Battery — one line for make.fun bounty u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef.
+"""Eighty-Six Sunsets, 3% Battery — a phone's line for make.fun.
 
-Standard library only. Fully deterministic: the same bytes on every run.
-The phone speaks about its battery and its owner's habits, with one clear turn.
+Standard library only, fully deterministic. The phone speaks about its
+battery and its owner's habits, with one clear turn.
 """
 
 import os
 from pathlib import Path
 
-LINE = "You took 86 photos of the same sunset, I'm at 3% battery, and somehow I'm the one who needs to be present."
+LINE = (
+    "You took 86 photos of the same sunset, I'm at 3% battery, and "
+    "somehow I'm the one who needs to be present."
+)
 MAX_CHARS = 200
 
 
