@@ -1,7 +1,7 @@
 """Eighty-Six Sunsets, 3% Battery — a phone's line for make.fun.
 
 Standard library only, fully deterministic. The phone speaks about its
-battery and its owner's habits, with one clear turn.
+battery and its owner's habits, with one clear final turn.
 """
 
 import os
